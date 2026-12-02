@@ -56,9 +56,6 @@ export default function ProblemsPage() {
       <div className="mx-auto max-w-7xl">
         {/* Header */}
         <div className="mb-8">
-          <p className="mb-2 text-sm font-medium text-violet-400">
-            YOUR LEARNING PATH
-          </p>
           <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">
             Problems
           </h1>
